@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Form</title>
+    <link rel="stylesheet" href="./assets/css/all.min.css"/>
+    <link rel="stylesheet" href="./assets/css/style.css"/>
+</head>
+<body>
+   <div class="myform">
+      <div class="container">
+           <form action="./index2.html" method="get">
+               <div id="countdownTimer"></div>
+               
+               <div class="inputbox">
+                   <input type="text" name="name" id="name" placeholder="User Name" required/>
+                   <i class="fa-regular fa-user"></i>  
+               </div>
+   
+               <div class="inputbox">
+                   <input type="email" name="email" id="email" placeholder="Email" required/>
+                   <i class="fa-regular fa-envelope"></i>
+               </div>
+   
+              <div class="inputbox">
+                <input type="password" name="password" id="password" placeholder="Password" required/>
+                <i class="fa-solid fa-eye-slash"></i>
+              </div>
+              <p id="message"></p>
+   
+               <button type="submit" id="btnsub">Submit</button>
+           </form>
+   
+       </div>
+   </div>
+   <script src="./assets/js/main.js"></script> 
+</body>
+</html>
